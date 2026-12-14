@@ -6,9 +6,9 @@ I am an MSc Computer Science student at TU Hamburg. Before that I worked on Java
 
 ## What I am working on
 
-- [VERZE](https://verze.gg): a platform for Fortnite island creators, and my BSc thesis (graded 5/5). It pulls live island analytics from the Epic Games, Osirion and Fortnite Data APIs into one dashboard.
+- [VERZE](https://verze.gg): a platform for game developers, with tools to learn, build and publish. It started as my BSc thesis (graded 5/5).
 - [CashCities](https://cashcities.io): a free multiplayer board game in the browser for 2 to 8 players, with bots, ranked play and leaderboards. One rules engine runs on both the server and the client.
-- Sovereign Hosting Platform: a team project with Vattenfall at TUHH. Six of us are building a cloud platform that runs only on EU infrastructure and open-source software. I am the Product Owner.
+- [Sovereign Hosting Platform](https://www.tuhh.de/tuhh/en/studium/im-studium/career-center/praxiserfahrung/fishing-for-experience/projekt-8-vattenfall): a team project with Vattenfall in the Fishing for Experience programme at TUHH. Six of us are building a hosting platform that runs only on infrastructure from EU companies and on open-source software. I am the Product Owner.
 
 ## Open source
 
